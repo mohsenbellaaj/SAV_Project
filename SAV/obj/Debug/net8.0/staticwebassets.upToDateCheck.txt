@@ -1,0 +1,15 @@
+wwwroot\images\Chaudière à condensation.png
+wwwroot\images\Climatiseur réversible.png
+wwwroot\images\Filtre à air.png
+wwwroot\images\Flexible douche 1.5m.png
+wwwroot\images\Joint caoutchouc.png
+wwwroot\images\Kit fixation mural.png
+wwwroot\images\Lavabo suspendu 60cm.png
+wwwroot\images\Mitigeur de douche.png
+wwwroot\images\Pompe à chaleur.png
+wwwroot\images\Programmateur hebdo.png
+wwwroot\images\Purgeur automatique.png
+wwwroot\images\Radiateur électrique.png
+wwwroot\images\Robinet thermostatique.png
+wwwroot\images\Télécommande universelle.png
+wwwroot\images\Thermostat connecté.png

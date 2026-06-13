@@ -1,0 +1,64 @@
+{
+  "name": "Reclamation Email Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "316d5872-0643-4553-93f2-de3896f68289",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "a4d8c89b-8e10-4822-b9cf-7d2d3e4e9f1a",
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1.1,
+      "position": [
+        250,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "sav@aquatherm.tn",
+        "toEmail": "={{ $json.body.clientEmail }}",
+        "subject": "=[AquaTherm SAV] Confirmation de votre réclamation #{{ $json.body.reclamationId }}",
+        "html": "=<div style=\"font-family: sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e2e8f0; border-radius: 12px;\">\n  <h2 style=\"color: #2563eb;\">AquaTherm Service Après-Vente</h2>\n  <p>Bonjour <strong>{{ $json.body.clientNom }}</strong>,</p>\n  <p>Nous vous confirmons la réception de votre réclamation concernant votre équipement.</p>\n  <hr style=\"border: none; border-top: 1px solid #e2e8f0; margin: 20px 0;\" />\n  <table style=\"width: 100%; border-collapse: collapse;\">\n    <tr>\n      <td style=\"padding: 8px 0; color: #64748b; font-weight: bold;\">Réclamation ID :</td>\n      <td style=\"padding: 8px 0; font-weight: 500;\">#{{ $json.body.reclamationId }}</td>\n    </tr>\n    <tr>\n      <td style=\"padding: 8px 0; color: #64748b; font-weight: bold;\">Équipement :</td>\n      <td style=\"padding: 8px 0; font-weight: 500;\">{{ $json.body.articleNom }}</td>\n    </tr>\n    <tr>\n      <td style=\"padding: 8px 0; color: #64748b; font-weight: bold;\">Priorité :</td>\n      <td style=\"padding: 8px 0; font-weight: 500;\">{{ $json.body.priorite }}</td>\n    </tr>\n    <tr>\n      <td style=\"padding: 8px 0; color: #64748b; font-weight: bold;\">Description :</td>\n      <td style=\"padding: 8px 0;\">{{ $json.body.description }}</td>\n    </tr>\n  </table>\n  <hr style=\"border: none; border-top: 1px solid #e2e8f0; margin: 20px 0;\" />\n  <p>Nos techniciens vont étudier votre demande et vous recontacteront dans les plus brefs délais.</p>\n  <p style=\"color: #64748b; font-size: 0.85rem; margin-top: 30px;\">Ceci est un message automatique de l'application AquaTherm SAV, merci de ne pas y répondre.</p>\n</div>",
+        "options": {}
+      },
+      "id": "f5e921d2-06df-4a6c-9411-eb61907cb51a",
+      "name": "Send Email (SMTP)",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [
+        500,
+        240
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "smtp-credential-id-placeholder",
+          "name": "Local SMTP Credentials"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send Email (SMTP)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {},
+  "versionId": "bc7801a2-a0e0-4d62-9f12-25cef81cd55d",
+  "id": "2",
+  "meta": {
+    "templateId": ""
+  }
+}

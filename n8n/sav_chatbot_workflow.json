@@ -1,0 +1,81 @@
+{
+  "name": "SAV Chatbot Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "sav-chatbot",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "e963ee8d-6a56-42d4-abf4-41d1d86d63d1",
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1.1,
+      "position": [
+        250,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={\n  \"reply\": \"{{ $node[\\\"Generate Answer\\\"].json.reply }}\",\n  \"actions\": {{ JSON.stringify($node[\\\"Generate Answer\\\"].json.actions) }}\n}",
+        "options": {}
+      },
+      "id": "67243c2c-cb0b-4fc6-b83b-9e4a3f1244bb",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [
+        750,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const message = $json.body.message || '';\nconst user = $json.body.user || {};\nconst msgLower = message.toLowerCase();\n\nlet reply = `Ahla bik ${user.username || 'client'}! Ena el assistant mte3 AquaTherm. Kifech najem n3awnek lyoum?`;\nlet actions = [\"Mes réclamations\", \"Mes articles\", \"Faire une réclamation\"];\n\nif (msgLower.includes('reclamation') || msgLower.includes('chkwa')) {\n  reply = \"Najem n3awnek tchouf el statut mte3 el réclamations mte3ek direct men el dashboard, wala tnajem t7el réclamation jdida.\";\n  actions = [\"Tchouf mes réclamations\", \"Ta3mel réclamation jdida\"];\n} else if (msgLower.includes('panne') || msgLower.includes('mouchkel') || msgLower.includes('garantie')) {\n  reply = \"Pour les pannes, nans7ek tثبت ken l'appareil mte3ek mezel sous garantie (techmel el pieces w main-d'oeuvre). Tnajem ta3mel réclamation fisa3 fisa3.\";\n  actions = [\"Mes articles\", \"Ta3mel réclamation jdida\"];\n} else if (msgLower.includes('salam') || msgLower.includes('bonjour') || msgLower.includes('ahla')) {\n  reply = `Ahla bik ${user.username || ''}! Ena chatbot n8n mte3 AquaTherm Service Après-Vente. Kifech nsa3dek?`;\n}\n\nreturn {\n  reply,\n  actions\n};"
+      },
+      "id": "61a2931a-6df7-4467-beea-21bbf23e1ef6",
+      "name": "Generate Answer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        500,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook Trigger": {
+      "main": [
+        [
+          {
+            "node": "Generate Answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Answer": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {},
+  "versionId": "bc7801a2-a0e0-4d62-9f12-25cef81cd55d",
+  "id": "1",
+  "meta": {
+    "templateId": ""
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\services\\reclamationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\services\\interventionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\services\\factureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\services\\categorieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\helpers\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\controllers\\reclamationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:controllers\\reclamationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\repositories\\ireclamationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\article\\articledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\repositories\\facturerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\repositories\\reclamationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.Articles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\intervention\\interventiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\entities\\intervention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\entities\\facture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\entities\\piece.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\services\\ifactureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\services\\iinterventionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\piece\\createpiecedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\piece\\piecedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\intervention\\createinterventiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\repositories\\categorierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\controllers\\facturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:controllers\\facturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\entities\\reclamation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\repositories\\interventionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\facture\\facturedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\categorie\\createcategoriedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\entities\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\entities\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\entities\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\reclamation\\updatestatutrrclamationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\reclamation\\reclamationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\reclamation\\createreclamationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\services\\ireclamationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\categorie\\categoriedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\article\\createarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\article\\updatearticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\repositories\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\dtos\\intervention\\updateinterventiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\sav.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:sav.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.AspNetRoles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\migrations\\20260516235859_finalstep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\migrations\\20260516234533_dercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\enums\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\controllers\\categoriecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:controllers\\categoriecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|c:\\users\\asus\\desktop\\mini-projet\\sav\\controllers\\interventioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F100C4E9-E8DA-44BB-9213-D5FBDE1A4CC2}|SAV.csproj|solutionrelative:controllers\\interventioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\models\\tokenrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\models\\authmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\models\\addrolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\services\\icategorieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\services\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\repositories\\iinterventionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\repositories\\ifacturerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\repositories\\icategorierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310A94B5-3337-499D-A8BB-97891887F1AF}|..\\Application\\Application.csproj|c:\\users\\asus\\desktop\\mini-projet\\application\\interfaces\\repositories\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15524441-57E9-46D7-91A3-199B953DAD81}|..\\Domaine\\Domaine.csproj|c:\\users\\asus\\desktop\\mini-projet\\domaine\\domaine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75F9581-EC27-41D5-A634-8EAD202B9B0C}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\asus\\desktop\\mini-projet\\infrastructure\\migrations\\20260516233453_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReclamationService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\ReclamationService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\ReclamationService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\ReclamationService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\ReclamationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:07:14.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T22:14:29.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAuwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:33:04.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\ArticleService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\ArticleService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\ArticleService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\ArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:10:43.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:20:44.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:56:18.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InterventionService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\InterventionService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\InterventionService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\InterventionService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\InterventionService.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAswCgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:07:09.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FactureService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\FactureService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\FactureService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\FactureService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\FactureService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:07:02.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategorieService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\CategorieService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\CategorieService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\CategorieService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\CategorieService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:54.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:20:58.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JWT.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Helpers\\JWT.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Helpers\\JWT.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Helpers\\JWT.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Helpers\\JWT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:09:49.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IReclamationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IReclamationRepository.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Repositories\\IReclamationRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IReclamationRepository.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Repositories\\IReclamationRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:09.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReclamationController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\ReclamationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReclamationController.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\ReclamationController.cs",
+              "RelativeToolTip": "Controllers\\ReclamationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:14:58.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReclamationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\ReclamationRepository.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Repositories\\ReclamationRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\ReclamationRepository.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Repositories\\ReclamationRepository.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAEgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:21:06.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Article\\ArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Article\\ArticleDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Article\\ArticleDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Article\\ArticleDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:00.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FactureRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\FactureRepository.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Repositories\\FactureRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\FactureRepository.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Repositories\\FactureRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:17:01.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "dbo.Articles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.Articles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.Articles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-20T18:32:15.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-20T22:59:17.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Intervention.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Intervention.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Entities\\Intervention.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Intervention.cs",
+              "RelativeToolTip": "..\\Domaine\\Entities\\Intervention.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:00:38.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Facture.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Facture.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Entities\\Facture.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Facture.cs",
+              "RelativeToolTip": "..\\Domaine\\Entities\\Facture.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA7wBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:00:46.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Piece.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Piece.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Entities\\Piece.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Piece.cs",
+              "RelativeToolTip": "..\\Domaine\\Entities\\Piece.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:00:57.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InterventionDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Intervention\\InterventionDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Intervention\\InterventionDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Intervention\\InterventionDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Intervention\\InterventionDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:28.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IFactureService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IFactureService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Services\\IFactureService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IFactureService.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Services\\IFactureService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:23.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IInterventionService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IInterventionService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Services\\IInterventionService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IInterventionService.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Services\\IInterventionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:24.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreatePieceDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Piece\\CreatePieceDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Piece\\CreatePieceDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Piece\\CreatePieceDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Piece\\CreatePieceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:02:39.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PieceDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Piece\\PieceDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Piece\\PieceDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Piece\\PieceDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Piece\\PieceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:02:54.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FactureController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\FactureController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FactureController.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\FactureController.cs",
+              "RelativeToolTip": "Controllers\\FactureController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAiwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:14:56.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Reclamation.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Reclamation.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Entities\\Reclamation.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Reclamation.cs",
+              "RelativeToolTip": "..\\Domaine\\Entities\\Reclamation.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAADwvyoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:59:21.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CategorieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\CategorieRepository.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Repositories\\CategorieRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\CategorieRepository.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Repositories\\CategorieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:17:00.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateInterventionDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Intervention\\CreateInterventionDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Intervention\\CreateInterventionDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Intervention\\CreateInterventionDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Intervention\\CreateInterventionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:26.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "InterventionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\InterventionRepository.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Repositories\\InterventionRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\InterventionRepository.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Repositories\\InterventionRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wCMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:21:00.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FactureDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Facture\\FactureDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Facture\\FactureDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Facture\\FactureDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Facture\\FactureDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:21.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateCategorieDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Categorie\\CreateCategorieDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Categorie\\CreateCategorieDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Categorie\\CreateCategorieDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Categorie\\CreateCategorieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:13.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Categorie.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Entities\\Categorie.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Categorie.cs",
+              "RelativeToolTip": "..\\Domaine\\Entities\\Categorie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:59:33.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Entities\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Utilisateur.cs",
+              "RelativeToolTip": "..\\Domaine\\Entities\\Utilisateur.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:00:51.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Article.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Entities\\Article.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Entities\\Article.cs",
+              "RelativeToolTip": "..\\Domaine\\Entities\\Article.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA9wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:00:36.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateStatutRrclamationDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Reclamation\\UpdateStatutRrclamationDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Reclamation\\UpdateStatutRrclamationDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Reclamation\\UpdateStatutRrclamationDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Reclamation\\UpdateStatutRrclamationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:30:25.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ReclamationDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Reclamation\\ReclamationDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Reclamation\\ReclamationDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Reclamation\\ReclamationDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Reclamation\\ReclamationDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:12:45.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateReclamationDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Reclamation\\CreateReclamationDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Reclamation\\CreateReclamationDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Reclamation\\CreateReclamationDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Reclamation\\CreateReclamationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:30:15.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IReclamationService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IReclamationService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Services\\IReclamationService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IReclamationService.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Services\\IReclamationService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:26.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CategorieDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Categorie\\CategorieDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Categorie\\CategorieDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Categorie\\CategorieDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Categorie\\CategorieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:11.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UpdateArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Article\\UpdateArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Article\\UpdateArticleDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Article\\UpdateArticleDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Article\\UpdateArticleDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:06.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreateArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Article\\CreateArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Article\\CreateArticleDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Article\\CreateArticleDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Article\\CreateArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:04.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\ArticleRepository.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Repositories\\ArticleRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Repositories\\ArticleRepository.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Repositories\\ArticleRepository.cs",
+              "ViewState": "AgIAACQAAAAANDMzM3MuwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:04:16.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArticleController.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "Controllers\\ArticleController.cs",
+              "ViewState": "AgIAABgAAACAZmZmZuYnwCgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:19:17.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UpdateInterventionDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Intervention\\UpdateInterventionDto.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTOs\\Intervention\\UpdateInterventionDto.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\DTOs\\Intervention\\UpdateInterventionDto.cs",
+              "RelativeToolTip": "..\\Application\\DTOs\\Intervention\\UpdateInterventionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:29:35.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SAV.csproj",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\SAV.csproj",
+              "RelativeDocumentMoniker": "SAV.csproj",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\SAV.csproj",
+              "RelativeToolTip": "SAV.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-17T11:10:52.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:20:55.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "dbo.AspNetUsers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.AspNetUsers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-17T10:54:53.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "dbo.AspNetRoles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.AspNetRoles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AquaThermSer/True/SqlTable/dbo.AspNetRoles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-17T10:54:45.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260516233453_initialcreate.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Migrations\\20260516233453_initialcreate.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Migrations\\20260516233453_initialcreate.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Migrations\\20260516233453_initialcreate.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Migrations\\20260516233453_initialcreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:34:54.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20260516234533_dercreate.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Migrations\\20260516234533_dercreate.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Migrations\\20260516234533_dercreate.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Migrations\\20260516234533_dercreate.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Migrations\\20260516234533_dercreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:45:33.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260516235859_finalstep.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Migrations\\20260516235859_finalstep.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Migrations\\20260516235859_finalstep.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Migrations\\20260516235859_finalstep.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Migrations\\20260516235859_finalstep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:58:59.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Enums\\Enum.cs",
+              "RelativeDocumentMoniker": "..\\Domaine\\Enums\\Enum.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Enums\\Enum.cs",
+              "RelativeToolTip": "..\\Domaine\\Enums\\Enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:23:20.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CategorieController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\CategorieController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategorieController.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\CategorieController.cs",
+              "RelativeToolTip": "Controllers\\CategorieController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:20:49.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "InterventionController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\InterventionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InterventionController.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\SAV\\Controllers\\InterventionController.cs",
+              "RelativeToolTip": "Controllers\\InterventionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:14:57.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TokenRequestModel.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\TokenRequestModel.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Models\\TokenRequestModel.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\TokenRequestModel.cs",
+              "RelativeToolTip": "..\\Application\\Models\\TokenRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:34.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Models\\RegisterModel.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\RegisterModel.cs",
+              "RelativeToolTip": "..\\Application\\Models\\RegisterModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:32.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AuthModel.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\AuthModel.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Models\\AuthModel.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\AuthModel.cs",
+              "RelativeToolTip": "..\\Application\\Models\\AuthModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:31.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AddRoleModel.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\AddRoleModel.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Models\\AddRoleModel.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Models\\AddRoleModel.cs",
+              "RelativeToolTip": "..\\Application\\Models\\AddRoleModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:29.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ICategorieService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\ICategorieService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Services\\ICategorieService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\ICategorieService.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Services\\ICategorieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:21.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IInterventionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IInterventionRepository.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Repositories\\IInterventionRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IInterventionRepository.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Repositories\\IInterventionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:06:01.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IFactureRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IFactureRepository.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Repositories\\IFactureRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IFactureRepository.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Repositories\\IFactureRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:05:52.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IArticleService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Services\\IArticleService.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Services\\IArticleService.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Services\\IArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:10:46.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ICategorieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\ICategorieRepository.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Repositories\\ICategorieRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\ICategorieRepository.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Repositories\\ICategorieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:05:46.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IArticleRepository.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Interfaces\\Repositories\\IArticleRepository.cs",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Application\\Interfaces\\Repositories\\IArticleRepository.cs",
+              "RelativeToolTip": "..\\Application\\Interfaces\\Repositories\\IArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T23:05:37.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Domaine.csproj",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Domaine.csproj",
+              "RelativeDocumentMoniker": "..\\Domaine\\Domaine.csproj",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Domaine\\Domaine.csproj",
+              "RelativeToolTip": "..\\Domaine\\Domaine.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T21:36:57.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\asus\\Desktop\\mini-projet\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "..\\Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T21:37:36.644Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
